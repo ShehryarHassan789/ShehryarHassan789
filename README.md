@@ -25,6 +25,7 @@ Currently, I'm building AI-powered applications, conducting research in adaptive
 - JavaScript
 - TypeScript
 - SQL
+- Assembly x86
 
 ### AI & Machine Learning
 - PyTorch
@@ -47,10 +48,7 @@ Currently, I'm building AI-powered applications, conducting research in adaptive
 
 ### Tools
 - Git
-- Docker
-- Linux
 - Firebase
-- Cloudinary
 
 ---
 
@@ -84,9 +82,9 @@ Research project using Machine Learning to dynamically recommend classical, post
 
 ## 📫 Connect
 
-- LinkedIn: *(add your link)*
+- LinkedIn: *www.linkedin.com/in/shehryar-hassan-coding*
 - Portfolio: *(coming soon)*
-- Email: *(professional email)*
+- Email: *shehryarhassan789@gmail.com*
 
 ---
 
