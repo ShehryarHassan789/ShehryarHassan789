@@ -1,11 +1,11 @@
 <h1 align="center">Hi, I'm Shehryar Hassan 👋</h1>
 
 <p align="center">
-  <strong>AI Engineer • Full-Stack Developer • Computer Science Student</strong>
+  <strong>Computer Science Student • Artificial Intelligence & Machine Learning • Full-Stack Development</strong>
 </p>
 
 <p align="center">
-Building intelligent software with Machine Learning, Computer Vision, and Modern Web Technologies.
+Interested in building intelligent systems at the intersection of machine learning, software engineering, and real-world applications.
 </p>
 
 <p align="center">
@@ -17,77 +17,44 @@ Building intelligent software with Machine Learning, Computer Vision, and Modern
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science student at **FAST NUCES** with a passion for building AI-powered software that solves real-world problems.
+I'm a Computer Science student at **FAST NUCES**, with a strong interest in Artificial Intelligence and its application to real-world problems.
 
-My interests include:
+My work spans **Machine Learning, Deep Learning, Computer Vision, Natural Language Processing, Retrieval-Augmented Generation, Recommendation Systems, and Full-Stack Development**.
 
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning & Deep Learning
-- 👁️ Computer Vision
-- 💬 Natural Language Processing
-- 📚 Retrieval-Augmented Generation (RAG)
-- 🌐 Full-Stack Development
+I enjoy working across the full development process—from designing and evaluating intelligent systems to integrating them into usable software applications.
 
-I enjoy taking ideas from research all the way to production—from training machine learning models to deploying scalable applications used by real users.
+> **Note:** Many of my projects were developed collaboratively and are maintained under **[TokenlessLabs](https://github.com/TokenlessLabs)**. My individual contributions are documented within the respective project repositories.
 
 ---
 
-## 🚀 Currently Building
+## 🚀 Currently Working On
 
-- 🐾 **FurEver Safe** — AI-powered platform improving pet safety and recovery
-- 🔐 **Adaptive Cryptographic Selection using Machine Learning** (Final Year Project)
-- 🧠 Exploring LLMs, RAG pipelines, and Computer Vision
-- 🌍 Building software with meaningful real-world impact
+* 🐾 **FurEver Safe** — AI-powered platform focused on pet safety and lost-pet recovery
+* 🔐 **Adaptive Cryptographic Selection using Machine Learning** — Final Year Project exploring ML-based selection between classical, post-quantum, and hybrid cryptographic approaches
+* 🧠 Exploring **LLMs, RAG pipelines, recommendation systems, and computer vision**
 
 ---
 
-## 🛠 Tech Stack
+## ⭐ Selected Projects
+
+| Project                                        | Description                                                                                                        |
+| ---------------------------------------------- | ------------------------------------------------------------------------------------------------------------------ |
+| ⚖️ **[LexiAssist](https://github.com/TokenlessLabs/LexiAssist)**            | RAG-based legal assistant combining FAISS, BM25, Reciprocal Rank Fusion, and CrossEncoder reranking.               |
+| 🍽️ **[Recommender AI](https://github.com/TokenlessLabs/Recommender-AI)**       | Hybrid recommendation system combining behavioural, popularity-based, and collaborative-filtering approaches.      |
+| 🎨 **[Image Pseudocolorizer](https://github.com/TokenlessLabs/Pseuodocolorizer)** | Attempt at Deep learning pipeline for grayscale image pseudocolorization using PyTorch.                                       |
+| 🐾 **[FurEver Safe](https://github.com/TokenlessLabs/FurEverSafe)**          | AI-powered platform designed to support pet safety and lost-pet recovery.                                          |
+| 🔐 **Adaptive Cryptographic Selection**        | Final Year Project investigating ML-driven selection of classical, post-quantum, and hybrid cryptographic schemes. |
+
+---
+
+## 🛠 Technical Stack
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,cpp,typescript,javascript,pytorch,opencv,react,nextjs,nodejs,express,postgres,docker,git,linux,vscode&perline=5"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,typescript,javascript,pytorch,opencv,react,nextjs,nodejs,express,postgres,docker,git,linux,vscode&perline=8"/>
 </p>
 
 ---
 
-## ⭐ Featured Projects
+## 🔬 Areas of Interest
 
-| Project | Description |
-|----------|-------------|
-| 🐾 **FurEver Safe** | AI-powered platform helping reunite lost pets and improve pet safety. |
-| ⚖️ **LexiAssist** | Retrieval-Augmented Generation legal assistant using FAISS, BM25, Reciprocal Rank Fusion and CrossEncoder reranking. |
-| 🎨 **Image Pseudocolorizer** | Deep learning pipeline for grayscale image pseudocolorization using PyTorch. |
-| 🔐 **Adaptive Cryptographic Selection** | Machine Learning framework recommending classical, post-quantum or hybrid cryptographic schemes dynamically. |
-
----
-
-## 📚 Research Interests
-
-```text
-Artificial Intelligence
-Machine Learning
-Computer Vision
-Natural Language Processing
-AI Systems
-Cybersecurity + AI
-Deep Learning
-```
-
-## 🤝 Let's Connect
-
-<p align="center">
-
-<a href="https://www.linkedin.com/in/shehryar-hassan-coding">
-<img src="https://skillicons.dev/icons?i=linkedin"/>
-</a>
-
-<a href="mailto:shehryarhassan789@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail"/>
-</a>
-
-</p>
-
----
-
-<p align="center">
-<i>"Building intelligent software that bridges research and real-world impact."</i>
-</p>
+**Artificial Intelligence • Machine Learning • Computer Vision • Natural Language Processing • Retrieval-Augmented Generation • Recommendation Systems • AI Systems • Cybersecurity + AI**
